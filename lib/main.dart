@@ -5,6 +5,12 @@ import 'package:receive_sharing_intent/receive_sharing_intent.dart';
 import 'package:chaipay_flutter_package/chaiport_classes/chaiport_impl.dart';
 
 void main() {
+  if (const String.fromEnvironment('PORTONE_CLIENT_KEY').isEmpty ||
+      const String.fromEnvironment('PORTONE_JWT_TOKEN').isEmpty) {
+    debugPrint('PortOne demo values are missing. Copy dart_defines.example.json '
+        'to dart_defines.json, fill in a test merchant\'s values and run with '
+        '--dart-define-from-file=dart_defines.json (see README).');
+  }
   runApp(const MyApp());
 }
 

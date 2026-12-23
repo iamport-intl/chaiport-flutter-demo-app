@@ -1,0 +1,5 @@
+{
+  "PORTONE_CLIENT_KEY": "your-test-client-key",
+  "PORTONE_JWT_TOKEN": "a-jwt-signed-with-that-merchant's-secret-key",
+  "PORTONE_SIGNATURE_HASH": "the-signature-hash-for-the-demo-order"
+}
