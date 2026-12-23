@@ -21,10 +21,11 @@ class _HomeState extends State<Home> {
   @override
   void initState() {
     super.initState();
-    jwtToken =
-        "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiYWlIS2FmS0lic2RVSkRPYiIsImlhdCI6MTY0NTYyMTgxNiwiZXhwIjoxNjQ1NjIxOTE2fQ.xp18wg3zbblIfc3w0v-6Ar3c-JNnz58TMhELMjmJWSU";
-    signatureHash = "cDoWMhvGpYQTM8xzw5Z7h5txsZID4slnB1UHdeM7WCc=";
-    clientKey = "aiHKafKIbsdUJDOb";
+    // Demo values come from a local, gitignored dart_defines.json (see README).
+    // Run with: flutter run --dart-define-from-file=dart_defines.json
+    jwtToken = "Bearer ${const String.fromEnvironment('PORTONE_JWT_TOKEN')}";
+    signatureHash = const String.fromEnvironment('PORTONE_SIGNATURE_HASH');
+    clientKey = const String.fromEnvironment('PORTONE_CLIENT_KEY');
     orderId = "5j9peJ349Z";
 
     chai = ChaiPortImpl(context, "sandbox");

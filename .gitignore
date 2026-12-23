@@ -44,3 +44,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local demo keys (copy dart_defines.example.json and fill in). Never commit.
+dart_defines.json
